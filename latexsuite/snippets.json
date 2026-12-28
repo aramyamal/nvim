@@ -1,0 +1,3002 @@
+[
+ {
+  "trig": "\\v\\Caa",
+  "regex": true,
+  "body": "\\$a\\$",
+  "mode": "text",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "aa"
+ },
+ {
+  "trig": "\\v\\C\\\\?([euU])\\\\psi lon",
+  "regex": true,
+  "body": "\\\\${LS_CAPTURE_1}psilon",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\?([euU])\\\\psi lon"
+ },
+ {
+  "trig": "\\v\\C\\\\?\\\\nabla ta",
+  "regex": true,
+  "body": "\\\\delta",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\?\\\\nabla ta"
+ },
+ {
+  "trig": "\\v\\C\\\\?vare\\\\psi lon",
+  "regex": true,
+  "body": "\\\\varepsilon",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1010,
+  "desc": "\\\\?vare\\\\psi lon"
+ },
+ {
+  "trig": ",,,",
+  "regex": false,
+  "body": "\\\\vdots",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": ",,,"
+ },
+ {
+  "trig": "pmod",
+  "regex": false,
+  "body": "\\\\pmod{${1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "pmod"
+ },
+ {
+  "trig": "bmod",
+  "regex": false,
+  "body": "\\\\bmod{${1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "bmod"
+ },
+ {
+  "trig": "quad",
+  "regex": false,
+  "body": "\\\\quad ",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "quad"
+ },
+ {
+  "trig": "inline",
+  "regex": false,
+  "body": "\\\\quad\\\\text{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "inline"
+ },
+ {
+  "trig": "gcd",
+  "regex": false,
+  "body": "\\\\gcd(${1}, ${2})${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "gcd"
+ },
+ {
+  "trig": "underb",
+  "regex": false,
+  "body": "\\\\underbrace{${1}\\}_{${2}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "underb"
+ },
+ {
+  "trig": "Alice",
+  "regex": false,
+  "body": "\\$\\\\text{Alice\\}\\$",
+  "mode": "text",
+  "auto": true,
+  "word": true,
+  "priority": 1000,
+  "desc": "Alice"
+ },
+ {
+  "trig": "Bob",
+  "regex": false,
+  "body": "\\$\\\\text{Bob\\}\\$",
+  "mode": "text",
+  "auto": true,
+  "word": true,
+  "priority": 1000,
+  "desc": "Bob"
+ },
+ {
+  "trig": "Eve",
+  "regex": false,
+  "body": "\\$\\\\text{Eve\\}\\$",
+  "mode": "text",
+  "auto": true,
+  "word": true,
+  "priority": 1000,
+  "desc": "Eve"
+ },
+ {
+  "trig": "ss",
+  "regex": false,
+  "body": "_{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ss"
+ },
+ {
+  "trig": "Rr",
+  "regex": false,
+  "body": "\\\\mathcal{R\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Rr"
+ },
+ {
+  "trig": "Pp",
+  "regex": false,
+  "body": "\\\\mathcal{P\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Pp"
+ },
+ {
+  "trig": "Tt",
+  "regex": false,
+  "body": "\\\\mathcal{T\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Tt"
+ },
+ {
+  "trig": "mid",
+  "regex": false,
+  "body": "\\\\mid ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "mid"
+ },
+ {
+  "trig": "nmid",
+  "regex": false,
+  "body": "\\\\nmid ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "nmid"
+ },
+ {
+  "trig": "|=",
+  "regex": false,
+  "body": "\\\\models ",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "|="
+ },
+ {
+  "trig": "[]]",
+  "regex": false,
+  "body": "\\\\square",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "[]]"
+ },
+ {
+  "trig": "<>",
+  "regex": false,
+  "body": "\\\\lozenge",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "<>"
+ },
+ {
+  "trig": "iff",
+  "regex": false,
+  "body": "if and only if",
+  "mode": "text",
+  "auto": true,
+  "word": true,
+  "priority": 1000,
+  "desc": "iff"
+ },
+ {
+  "trig": "Aa",
+  "regex": false,
+  "body": "\\\\mathcal{A\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Aa"
+ },
+ {
+  "trig": "Kk",
+  "regex": false,
+  "body": "\\\\mathcal{K\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Kk"
+ },
+ {
+  "trig": "Mm",
+  "regex": false,
+  "body": "\\\\mathcal{M\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Mm"
+ },
+ {
+  "trig": "Cc",
+  "regex": false,
+  "body": "\\\\mathcal{C\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Cc"
+ },
+ {
+  "trig": "Ii",
+  "regex": false,
+  "body": "\\\\mathcal{I\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Ii"
+ },
+ {
+  "trig": "until",
+  "regex": false,
+  "body": "\\\\mathcal{U\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "until"
+ },
+ {
+  "trig": "Bb",
+  "regex": false,
+  "body": "\\\\mathcal{B\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Bb"
+ },
+ {
+  "trig": "|-",
+  "regex": false,
+  "body": "\\\\vdash",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "|-"
+ },
+ {
+  "trig": "dfrac",
+  "regex": false,
+  "body": "\\\\dfrac{${1}\\}{${2}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "dfrac"
+ },
+ {
+  "trig": "backs",
+  "regex": false,
+  "body": "\\\\backslash ",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "backs"
+ },
+ {
+  "trig": "and",
+  "regex": false,
+  "body": "\\\\land",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "and"
+ },
+ {
+  "trig": "orr",
+  "regex": false,
+  "body": "\\\\lor",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "orr"
+ },
+ {
+  "trig": "eval",
+  "regex": false,
+  "body": "\\\\Downarrow ",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "eval"
+ },
+ {
+  "trig": ":=",
+  "regex": false,
+  "body": "\\\\coloneqq ",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": ":="
+ },
+ {
+  "trig": "EE",
+  "regex": false,
+  "body": "\\\\mathbb{E\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "EE"
+ },
+ {
+  "trig": "GG",
+  "regex": false,
+  "body": "\\\\mathbb{G\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "GG"
+ },
+ {
+  "trig": "\\vdash>",
+  "regex": false,
+  "body": "\\\\mapsto ",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\vdash>"
+ },
+ {
+  "trig": "not",
+  "regex": false,
+  "body": "\\\\not ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "not"
+ },
+ {
+  "trig": "isom",
+  "regex": false,
+  "body": "\\\\cong ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "isom"
+ },
+ {
+  "trig": "Oo",
+  "regex": false,
+  "body": "\\\\mathcal{O\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Oo"
+ },
+ {
+  "trig": "subn",
+  "regex": false,
+  "body": "\\\\trianglelefteq",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "subn"
+ },
+ {
+  "trig": "$i$.$e$. ",
+  "regex": false,
+  "body": "i.e. ",
+  "mode": "text",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "$i$.$e$. "
+ },
+ {
+  "trig": "$i$.$e$.,",
+  "regex": false,
+  "body": "i.e.,",
+  "mode": "text",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "$i$.$e$.,"
+ },
+ {
+  "trig": "<-",
+  "regex": false,
+  "body": "\\\\leftarrow",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "<-"
+ },
+ {
+  "trig": "(+))",
+  "regex": false,
+  "body": "\\\\bigoplus",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "(+))"
+ },
+ {
+  "trig": "(x))",
+  "regex": false,
+  "body": "\\\\bigotimes",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "(x))"
+ },
+ {
+  "trig": "overs",
+  "regex": false,
+  "body": "\\\\overset{${1}\\}{${2}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "overs"
+ },
+ {
+  "trig": "\\neg le",
+  "regex": false,
+  "body": "negl(${1})",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\neg le"
+ },
+ {
+  "trig": "underbr",
+  "regex": false,
+  "body": "\\\\underbrace{ ${1} \\}_{ ${2} \\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "underbr"
+ },
+ {
+  "trig": "overbrace",
+  "regex": false,
+  "body": "\\\\overbrace{ ${1} \\}^{ ${2} \\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "overbrace"
+ },
+ {
+  "trig": "underset",
+  "regex": false,
+  "body": "\\\\underset{ ${1} \\}{ ${2} \\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "underset"
+ },
+ {
+  "trig": "cancel",
+  "regex": false,
+  "body": "\\\\cancel{ ${1} \\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "cancel"
+ },
+ {
+  "trig": "\\cancel{ to }",
+  "regex": false,
+  "body": "\\\\cancelto{ ${1} \\}{ ${2} \\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\cancel{ to }"
+ },
+ {
+  "trig": "CNOT",
+  "regex": false,
+  "body": "\\\\mathrm{CNOT\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "CNOT"
+ },
+ {
+  "trig": "b\\otimes ed",
+  "regex": false,
+  "body": "\\\\boxed{ ${1} \\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "b\\otimes ed"
+ },
+ {
+  "trig": "binom",
+  "regex": false,
+  "body": "\\\\binom{ ${1} \\}{ ${2} \\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "binom"
+ },
+ {
+  "trig": "$e$.$g$. ",
+  "regex": false,
+  "body": "*e.g.* ",
+  "mode": "text",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "$e$.$g$. "
+ },
+ {
+  "trig": "$e$.$g$.,",
+  "regex": false,
+  "body": "*e.g.*,",
+  "mode": "text",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "$e$.$g$.,"
+ },
+ {
+  "trig": "sampl",
+  "regex": false,
+  "body": "\\\\overset{\\\\\\$\\}{\\\\leftarrow\\} ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "sampl"
+ },
+ {
+  "trig": "overl",
+  "regex": false,
+  "body": "\\\\overline{${1}\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "overl"
+ },
+ {
+  "trig": "unders",
+  "regex": false,
+  "body": "\\\\underset{${1}\\}{${2}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "unders"
+ },
+ {
+  "trig": "Gg",
+  "regex": false,
+  "body": "\\\\mathcal{G\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Gg"
+ },
+ {
+  "trig": "sqx",
+  "regex": false,
+  "body": "\\\\sqrt[${1}]{ ${2} \\}${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "sqx"
+ },
+ {
+  "trig": "Ff",
+  "regex": false,
+  "body": "\\\\mathcal{F\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Ff"
+ },
+ {
+  "trig": "tsf",
+  "regex": false,
+  "body": "\\\\textsf{${1}\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "tsf"
+ },
+ {
+  "trig": "deg",
+  "regex": false,
+  "body": "\\\\operatorname{deg\\} ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "deg"
+ },
+ {
+  "trig": "char",
+  "regex": false,
+  "body": "\\\\operatorname{char\\} ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "char"
+ },
+ {
+  "trig": "Frob",
+  "regex": false,
+  "body": "\\\\operatorname{Frob\\} ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Frob"
+ },
+ {
+  "trig": "ord",
+  "regex": false,
+  "body": "\\\\operatorname{ord\\} ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ord"
+ },
+ {
+  "trig": "lcm",
+  "regex": false,
+  "body": "\\\\operatorname{lcm\\}(${1}, ${2}) ",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "lcm"
+ },
+ {
+  "trig": "txt",
+  "regex": false,
+  "body": "\\\\text{${1}\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "txt"
+ },
+ {
+  "trig": "tbf",
+  "regex": false,
+  "body": "\\\\textbf{${1}\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "tbf"
+ },
+ {
+  "trig": "\\implies by",
+  "regex": false,
+  "body": "\\\\impliedby",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\implies by"
+ },
+ {
+  "trig": "Pr",
+  "regex": false,
+  "body": "\\\\Pr\\\\left[ ${1} \\\\right] ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Pr"
+ },
+ {
+  "trig": "Ss",
+  "regex": false,
+  "body": "\\\\mathcal{S\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Ss"
+ },
+ {
+  "trig": "Ee",
+  "regex": false,
+  "body": "\\\\mathcal{E\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Ee"
+ },
+ {
+  "trig": "\\mathcal{S}s",
+  "regex": false,
+  "body": "S_{${1}\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\mathcal{S}s"
+ },
+ {
+  "trig": "$s$.$t$. ",
+  "regex": false,
+  "body": "s.t. ",
+  "mode": "text",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "$s$.$t$. "
+ },
+ {
+  "trig": "$s$.$t$.,",
+  "regex": false,
+  "body": "s.t.,",
+  "mode": "text",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "$s$.$t$.,"
+ },
+ {
+  "trig": "$w$.$r$.$t$. ",
+  "regex": false,
+  "body": "w.r.t. ",
+  "mode": "text",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "$w$.$r$.$t$. "
+ },
+ {
+  "trig": "$w$.$r$.$t$.,",
+  "regex": false,
+  "body": "w.r.t.,",
+  "mode": "text",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "$w$.$r$.$t$.,"
+ },
+ {
+  "trig": "oper",
+  "regex": false,
+  "body": "\\\\operatorname{${1}\\}(${2}) ${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "oper"
+ },
+ {
+  "trig": "ttt",
+  "regex": false,
+  "body": "\\\\texttt{${1}\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ttt"
+ },
+ {
+  "trig": "GF",
+  "regex": false,
+  "body": "\\\\operatorname{GF\\} (${1}) ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "GF"
+ },
+ {
+  "trig": "\\pk",
+  "regex": false,
+  "body": "\\\\mathsf{pk\\} ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\pk"
+ },
+ {
+  "trig": "\\sk",
+  "regex": false,
+  "body": "\\\\mathsf{sk\\} ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\sk"
+ },
+ {
+  "trig": "\\id",
+  "regex": false,
+  "body": "\\\\mathsf{id\\} ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\id"
+ },
+ {
+  "trig": "subs",
+  "regex": false,
+  "body": "\\\\substack{${1}\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "subs"
+ },
+ {
+  "trig": "transp",
+  "regex": false,
+  "body": "^{\\\\top\\} ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "transp"
+ },
+ {
+  "trig": "bs",
+  "regex": false,
+  "body": "\\\\boldsymbol{${1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "bs"
+ },
+ {
+  "trig": "odot",
+  "regex": false,
+  "body": "\\\\odot ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "odot"
+ },
+ {
+  "trig": "sf",
+  "regex": false,
+  "body": "\\\\mathsf{${1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "sf"
+ },
+ {
+  "trig": "frak",
+  "regex": false,
+  "body": "\\\\mathfrak{${1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "frak"
+ },
+ {
+  "trig": "cal",
+  "regex": false,
+  "body": "\\\\mathcal{${1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "cal"
+ },
+ {
+  "trig": "sub!=",
+  "regex": false,
+  "body": "\\\\subsetneq ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "sub!="
+ },
+ {
+  "trig": "supp",
+  "regex": false,
+  "body": "\\\\sup{ ${1:n} \\} ${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "supp"
+ },
+ {
+  "trig": "inf",
+  "regex": false,
+  "body": "\\\\inf{ ${1:n} \\} ${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "inf"
+ },
+ {
+  "trig": "\\xi nn",
+  "regex": false,
+  "body": "x \\\\in",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\xi nn"
+ },
+ {
+  "trig": "\\cup",
+  "regex": false,
+  "body": "\\\\bigcup_{${1}\\}^{${2}\\} ${3}",
+  "mode": "math",
+  "auto": false,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\cup"
+ },
+ {
+  "trig": "\\cap",
+  "regex": false,
+  "body": "\\\\bigcap_{${1}\\}^{${2}\\} ${3}",
+  "mode": "math",
+  "auto": false,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\cap"
+ },
+ {
+  "trig": "mk",
+  "regex": false,
+  "body": "\\$${1}\\$",
+  "mode": "text",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "mk"
+ },
+ {
+  "trig": "dm",
+  "regex": false,
+  "body": "\\\\[\n${1}\n\\\\]",
+  "mode": "text",
+  "auto": true,
+  "word": true,
+  "priority": 1000,
+  "desc": "dm"
+ },
+ {
+  "trig": "beg",
+  "regex": false,
+  "body": "\\\\begin{${1}\\}\n${2}\n\\\\end{${1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "beg"
+ },
+ {
+  "trig": "@a",
+  "regex": false,
+  "body": "\\\\alpha",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@a"
+ },
+ {
+  "trig": "@b",
+  "regex": false,
+  "body": "\\\\beta",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@b"
+ },
+ {
+  "trig": "@g",
+  "regex": false,
+  "body": "\\\\gamma",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@g"
+ },
+ {
+  "trig": "@G",
+  "regex": false,
+  "body": "\\\\Gamma",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@G"
+ },
+ {
+  "trig": "@d",
+  "regex": false,
+  "body": "\\\\delta",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@d"
+ },
+ {
+  "trig": "@D",
+  "regex": false,
+  "body": "\\\\Delta",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@D"
+ },
+ {
+  "trig": "@e",
+  "regex": false,
+  "body": "\\\\epsilon",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@e"
+ },
+ {
+  "trig": ":e",
+  "regex": false,
+  "body": "\\\\varepsilon",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": ":e"
+ },
+ {
+  "trig": "@z",
+  "regex": false,
+  "body": "\\\\zeta",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@z"
+ },
+ {
+  "trig": "@t",
+  "regex": false,
+  "body": "\\\\theta",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@t"
+ },
+ {
+  "trig": "@T",
+  "regex": false,
+  "body": "\\\\Theta",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@T"
+ },
+ {
+  "trig": ":t",
+  "regex": false,
+  "body": "\\\\vartheta",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": ":t"
+ },
+ {
+  "trig": "@i",
+  "regex": false,
+  "body": "\\\\iota",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@i"
+ },
+ {
+  "trig": "@k",
+  "regex": false,
+  "body": "\\\\kappa",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@k"
+ },
+ {
+  "trig": "@l",
+  "regex": false,
+  "body": "\\\\lambda",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@l"
+ },
+ {
+  "trig": "@L",
+  "regex": false,
+  "body": "\\\\Lambda",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@L"
+ },
+ {
+  "trig": "@s",
+  "regex": false,
+  "body": "\\\\sigma",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@s"
+ },
+ {
+  "trig": "@S",
+  "regex": false,
+  "body": "\\\\Sigma",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@S"
+ },
+ {
+  "trig": "@u",
+  "regex": false,
+  "body": "\\\\upsilon",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@u"
+ },
+ {
+  "trig": "@U",
+  "regex": false,
+  "body": "\\\\Upsilon",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@U"
+ },
+ {
+  "trig": "@o",
+  "regex": false,
+  "body": "\\\\omega",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@o"
+ },
+ {
+  "trig": "@O",
+  "regex": false,
+  "body": "\\\\Omega",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "@O"
+ },
+ {
+  "trig": "ome",
+  "regex": false,
+  "body": "\\\\omega",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ome"
+ },
+ {
+  "trig": "Ome",
+  "regex": false,
+  "body": "\\\\Omega",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Ome"
+ },
+ {
+  "trig": "text",
+  "regex": false,
+  "body": "\\\\text{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "text"
+ },
+ {
+  "trig": "\"",
+  "regex": false,
+  "body": "\\\\text{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\""
+ },
+ {
+  "trig": "sr",
+  "regex": false,
+  "body": "^{2\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "sr"
+ },
+ {
+  "trig": "cb",
+  "regex": false,
+  "body": "^{3\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "cb"
+ },
+ {
+  "trig": "rd",
+  "regex": false,
+  "body": "^{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "rd"
+ },
+ {
+  "trig": "_",
+  "regex": false,
+  "body": "_{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "_"
+ },
+ {
+  "trig": "sts",
+  "regex": false,
+  "body": "_\\\\text{${1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "sts"
+ },
+ {
+  "trig": "sqr",
+  "regex": false,
+  "body": "\\\\sqrt{ ${1} \\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "sqr"
+ },
+ {
+  "trig": "//",
+  "regex": false,
+  "body": "\\\\frac{${1}\\}{${2}\\}${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "//"
+ },
+ {
+  "trig": "ee",
+  "regex": false,
+  "body": "e^{ ${1} \\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ee"
+ },
+ {
+  "trig": "invs",
+  "regex": false,
+  "body": "^{-1\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "invs"
+ },
+ {
+  "trig": "\\v\\C([A-Za-z])(\\d)",
+  "regex": true,
+  "body": "${LS_CAPTURE_1}_{${LS_CAPTURE_2}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 990,
+  "desc": "Auto letter subscript"
+ },
+ {
+  "trig": "\\v\\C([^\\\\])(exp|log|ln)",
+  "regex": true,
+  "body": "${LS_CAPTURE_1}\\\\${LS_CAPTURE_2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "([^\\\\])(exp|log|ln)"
+ },
+ {
+  "trig": "conj",
+  "regex": false,
+  "body": "^{*\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "conj"
+ },
+ {
+  "trig": "Re",
+  "regex": false,
+  "body": "\\\\mathrm{Re\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Re"
+ },
+ {
+  "trig": "Im",
+  "regex": false,
+  "body": "\\\\mathrm{Im\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Im"
+ },
+ {
+  "trig": "bf",
+  "regex": false,
+  "body": "\\\\mathbf{${1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "bf"
+ },
+ {
+  "trig": "rm",
+  "regex": false,
+  "body": "\\\\mathrm{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "rm"
+ },
+ {
+  "trig": "\\v\\C([^\\\\])(det)",
+  "regex": true,
+  "body": "${LS_CAPTURE_1}\\\\${LS_CAPTURE_2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "([^\\\\])(det)"
+ },
+ {
+  "trig": "trace",
+  "regex": false,
+  "body": "\\\\mathrm{Tr\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "trace"
+ },
+ {
+  "trig": "\\v\\C([a-zA-Z])hat",
+  "regex": true,
+  "body": "\\\\hat{${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "([a-zA-Z])hat"
+ },
+ {
+  "trig": "\\v\\C([a-zA-Z])bar",
+  "regex": true,
+  "body": "\\\\bar{${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "([a-zA-Z])bar"
+ },
+ {
+  "trig": "\\v\\C([a-zA-Z])dot",
+  "regex": true,
+  "body": "\\\\dot{${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 990,
+  "desc": "([a-zA-Z])dot"
+ },
+ {
+  "trig": "\\v\\C([a-zA-Z])ddot",
+  "regex": true,
+  "body": "\\\\ddot{${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1010,
+  "desc": "([a-zA-Z])ddot"
+ },
+ {
+  "trig": "\\v\\C([a-zA-Z])tilde",
+  "regex": true,
+  "body": "\\\\tilde{${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "([a-zA-Z])tilde"
+ },
+ {
+  "trig": "\\v\\C([a-zA-Z])underline",
+  "regex": true,
+  "body": "\\\\underline{${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "([a-zA-Z])underline"
+ },
+ {
+  "trig": "\\v\\C([a-zA-Z])vec",
+  "regex": true,
+  "body": "\\\\vec{${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "([a-zA-Z])vec"
+ },
+ {
+  "trig": "\\v\\C([a-zA-Z]),\\.",
+  "regex": true,
+  "body": "\\\\mathbf{${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "([a-zA-Z]),\\."
+ },
+ {
+  "trig": "\\v\\C([a-zA-Z])\\.,",
+  "regex": true,
+  "body": "\\\\mathbf{${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "([a-zA-Z])\\.,"
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega),\\.",
+  "regex": true,
+  "body": "\\\\boldsymbol{\\\\${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK}),\\."
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega)\\.,",
+  "regex": true,
+  "body": "\\\\boldsymbol{\\\\${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK})\\.,"
+ },
+ {
+  "trig": "hat",
+  "regex": false,
+  "body": "\\\\hat{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "hat"
+ },
+ {
+  "trig": "bar",
+  "regex": false,
+  "body": "\\\\bar{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "bar"
+ },
+ {
+  "trig": "dot",
+  "regex": false,
+  "body": "\\\\dot{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 990,
+  "desc": "dot"
+ },
+ {
+  "trig": "ddot",
+  "regex": false,
+  "body": "\\\\ddot{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ddot"
+ },
+ {
+  "trig": "cdot",
+  "regex": false,
+  "body": "\\\\cdot ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "cdot"
+ },
+ {
+  "trig": "tilde",
+  "regex": false,
+  "body": "\\\\tilde{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "tilde"
+ },
+ {
+  "trig": "underl",
+  "regex": false,
+  "body": "\\\\underline{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "underl"
+ },
+ {
+  "trig": "vec",
+  "regex": false,
+  "body": "\\\\vec{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "vec"
+ },
+ {
+  "trig": "\\v\\C([A-Za-z])_(\\d\\d)",
+  "regex": true,
+  "body": "${LS_CAPTURE_1}_{${LS_CAPTURE_2}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "([A-Za-z])_(\\d\\d)"
+ },
+ {
+  "trig": "\\v\\C\\\\hat\\{([A-Za-z])\\}(\\d)",
+  "regex": true,
+  "body": "\\\\hat{${LS_CAPTURE_1}\\}_{${LS_CAPTURE_2}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\hat{([A-Za-z])}(\\d)"
+ },
+ {
+  "trig": "\\v\\C\\\\vec\\{([A-Za-z])\\}(\\d)",
+  "regex": true,
+  "body": "\\\\vec{${LS_CAPTURE_1}\\}_{${LS_CAPTURE_2}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\vec{([A-Za-z])}(\\d)"
+ },
+ {
+  "trig": "\\v\\C\\\\mathbf\\{([A-Za-z])\\}(\\d)",
+  "regex": true,
+  "body": "\\\\mathbf{${LS_CAPTURE_1}\\}_{${LS_CAPTURE_2}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\mathbf{([A-Za-z])}(\\d)"
+ },
+ {
+  "trig": "xnn",
+  "regex": false,
+  "body": "x_{n\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "xnn"
+ },
+ {
+  "trig": "\\xii",
+  "regex": false,
+  "body": "x_{i\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1010,
+  "desc": "\\xii"
+ },
+ {
+  "trig": "xjj",
+  "regex": false,
+  "body": "x_{j\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "xjj"
+ },
+ {
+  "trig": "xp1",
+  "regex": false,
+  "body": "x_{n+1\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "xp1"
+ },
+ {
+  "trig": "ynn",
+  "regex": false,
+  "body": "y_{n\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ynn"
+ },
+ {
+  "trig": "yii",
+  "regex": false,
+  "body": "y_{i\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "yii"
+ },
+ {
+  "trig": "yjj",
+  "regex": false,
+  "body": "y_{j\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "yjj"
+ },
+ {
+  "trig": "ooo",
+  "regex": false,
+  "body": "\\\\infty",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ooo"
+ },
+ {
+  "trig": "sum",
+  "regex": false,
+  "body": "\\\\sum",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "sum"
+ },
+ {
+  "trig": "prod",
+  "regex": false,
+  "body": "\\\\prod",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "prod"
+ },
+ {
+  "trig": "\\sum",
+  "regex": false,
+  "body": "\\\\sum_{${1:i}=${2:1}\\}^{${3:n}\\} ${4}",
+  "mode": "math",
+  "auto": false,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\sum"
+ },
+ {
+  "trig": "\\prod",
+  "regex": false,
+  "body": "\\\\prod_{${1:i}=${2:1}\\}^{${3:n}\\} ${4}",
+  "mode": "math",
+  "auto": false,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\prod"
+ },
+ {
+  "trig": "lim",
+  "regex": false,
+  "body": "\\\\lim_{ ${1:n} \\\\to ${2:\\\\infty} \\} ${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "lim"
+ },
+ {
+  "trig": "+-",
+  "regex": false,
+  "body": "\\\\pm",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "+-"
+ },
+ {
+  "trig": "-+",
+  "regex": false,
+  "body": "\\\\mp",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "-+"
+ },
+ {
+  "trig": "...",
+  "regex": false,
+  "body": "\\\\dots",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "..."
+ },
+ {
+  "trig": "nabl",
+  "regex": false,
+  "body": "\\\\nabla",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "nabl"
+ },
+ {
+  "trig": "del",
+  "regex": false,
+  "body": "\\\\nabla",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "del"
+ },
+ {
+  "trig": "xx",
+  "regex": false,
+  "body": "\\\\times",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "xx"
+ },
+ {
+  "trig": "**",
+  "regex": false,
+  "body": "\\\\cdot",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "**"
+ },
+ {
+  "trig": "para",
+  "regex": false,
+  "body": "\\\\parallel",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "para"
+ },
+ {
+  "trig": "===",
+  "regex": false,
+  "body": "\\\\equiv ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "==="
+ },
+ {
+  "trig": "!=",
+  "regex": false,
+  "body": "\\\\neq",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "!="
+ },
+ {
+  "trig": ">=",
+  "regex": false,
+  "body": "\\\\geq",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": ">="
+ },
+ {
+  "trig": "<=",
+  "regex": false,
+  "body": "\\\\leq",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "<="
+ },
+ {
+  "trig": ">>",
+  "regex": false,
+  "body": "\\\\gg",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": ">>"
+ },
+ {
+  "trig": "<<",
+  "regex": false,
+  "body": "\\\\ll",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "<<"
+ },
+ {
+  "trig": "simm",
+  "regex": false,
+  "body": "\\\\sim",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "simm"
+ },
+ {
+  "trig": "sim=",
+  "regex": false,
+  "body": "\\\\simeq",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "sim="
+ },
+ {
+  "trig": "prop",
+  "regex": false,
+  "body": "\\\\propto",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "prop"
+ },
+ {
+  "trig": "<->",
+  "regex": false,
+  "body": "\\\\leftrightarrow ",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "<->"
+ },
+ {
+  "trig": "->",
+  "regex": false,
+  "body": "\\\\to",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "->"
+ },
+ {
+  "trig": "\\ton",
+  "regex": false,
+  "body": "\\\\xrightarrow{${1:n} \\\\to ${2:\\\\infty}\\} ${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "->n: arrow labelled n to infinity"
+ },
+ {
+  "trig": "!>",
+  "regex": false,
+  "body": "\\\\mapsto",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "!>"
+ },
+ {
+  "trig": "=>",
+  "regex": false,
+  "body": "\\\\implies",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "=>"
+ },
+ {
+  "trig": "=<",
+  "regex": false,
+  "body": "\\\\impliedby",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "=<"
+ },
+ {
+  "trig": "\\leq>",
+  "regex": false,
+  "body": "\\\\Longleftrightarrow ${1}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\leq>"
+ },
+ {
+  "trig": "\\int ers",
+  "regex": false,
+  "body": "\\\\cap",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\int ers"
+ },
+ {
+  "trig": "union",
+  "regex": false,
+  "body": "\\\\cup",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "union"
+ },
+ {
+  "trig": "inn",
+  "regex": false,
+  "body": "\\\\in",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "inn"
+ },
+ {
+  "trig": "\\not in",
+  "regex": false,
+  "body": "\\\\not\\\\in",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\not in"
+ },
+ {
+  "trig": "smin",
+  "regex": false,
+  "body": "\\\\setminus",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "smin"
+ },
+ {
+  "trig": "sub=",
+  "regex": false,
+  "body": "\\\\subseteq",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "sub="
+ },
+ {
+  "trig": "sup=",
+  "regex": false,
+  "body": "\\\\supseteq",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "sup="
+ },
+ {
+  "trig": "eset",
+  "regex": false,
+  "body": "\\\\varnothing",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "eset"
+ },
+ {
+  "trig": "set",
+  "regex": false,
+  "body": "\\\\{ ${1} \\\\\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "set"
+ },
+ {
+  "trig": "e\\xi sts",
+  "regex": false,
+  "body": "\\\\exists",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1010,
+  "desc": "e\\xi sts"
+ },
+ {
+  "trig": "emptyset",
+  "regex": false,
+  "body": "\\\\varnothing",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "emptyset"
+ },
+ {
+  "trig": "varn",
+  "regex": false,
+  "body": "\\\\varnothing",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "varn"
+ },
+ {
+  "trig": "Ll",
+  "regex": false,
+  "body": "\\\\mathcal{L\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Ll"
+ },
+ {
+  "trig": "Hh",
+  "regex": false,
+  "body": "\\\\mathcal{H\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Hh"
+ },
+ {
+  "trig": "CC",
+  "regex": false,
+  "body": "\\\\mathbb{C\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "CC"
+ },
+ {
+  "trig": "RR",
+  "regex": false,
+  "body": "\\\\mathbb{R\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "RR"
+ },
+ {
+  "trig": "ZZ",
+  "regex": false,
+  "body": "\\\\mathbb{Z\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ZZ"
+ },
+ {
+  "trig": "NN",
+  "regex": false,
+  "body": "\\\\mathbb{N\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "NN"
+ },
+ {
+  "trig": "FF",
+  "regex": false,
+  "body": "\\\\mathbb{F\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "FF"
+ },
+ {
+  "trig": "QQ",
+  "regex": false,
+  "body": "\\\\mathbb{Q\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "QQ"
+ },
+ {
+  "trig": "\\v\\C([^\\\\])(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega)",
+  "regex": true,
+  "body": "${LS_CAPTURE_1}\\\\${LS_CAPTURE_2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Add backslash before Greek letters"
+ },
+ {
+  "trig": "\\v\\C([^\\\\])(parallel|perp|partial|nabla|hbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|circ|times|simeq|approx)",
+  "regex": true,
+  "body": "${LS_CAPTURE_1}\\\\${LS_CAPTURE_2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Add backslash before symbols"
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega|parallel|perp|partial|nabla|hbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|circ|times|simeq|approx|leq|geq|neq|gg|ll|equiv|sim|propto|rightarrow|leftarrow|Rightarrow|Leftarrow|leftrightarrow|to|mapsto|cap|cup|in|sum|prod|exp|ln|log|det|dots|vdots|ddots|pm|mp|int|iint|iiint|oint)([A-Za-z])",
+  "regex": true,
+  "body": "\\\\${LS_CAPTURE_1} ${LS_CAPTURE_2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK}|${SYMBOL}|${MORE_SYMBOLS})([A-Za-z])"
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega|parallel|perp|partial|nabla|hbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|circ|times|simeq|approx) sr",
+  "regex": true,
+  "body": "\\\\${LS_CAPTURE_1}^{2\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK}|${SYMBOL}) sr"
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega|parallel|perp|partial|nabla|hbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|circ|times|simeq|approx) cb",
+  "regex": true,
+  "body": "\\\\${LS_CAPTURE_1}^{3\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK}|${SYMBOL}) cb"
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega|parallel|perp|partial|nabla|hbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|circ|times|simeq|approx) rd",
+  "regex": true,
+  "body": "\\\\${LS_CAPTURE_1}^{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK}|${SYMBOL}) rd"
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega|parallel|perp|partial|nabla|hbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|circ|times|simeq|approx) hat",
+  "regex": true,
+  "body": "\\\\hat{\\\\${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK}|${SYMBOL}) hat"
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega|parallel|perp|partial|nabla|hbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|circ|times|simeq|approx) dot",
+  "regex": true,
+  "body": "\\\\dot{\\\\${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK}|${SYMBOL}) dot"
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega|parallel|perp|partial|nabla|hbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|circ|times|simeq|approx) bar",
+  "regex": true,
+  "body": "\\\\bar{\\\\${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK}|${SYMBOL}) bar"
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega|parallel|perp|partial|nabla|hbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|circ|times|simeq|approx) vec",
+  "regex": true,
+  "body": "\\\\vec{\\\\${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK}|${SYMBOL}) vec"
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega|parallel|perp|partial|nabla|hbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|circ|times|simeq|approx) tilde",
+  "regex": true,
+  "body": "\\\\tilde{\\\\${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK}|${SYMBOL}) tilde"
+ },
+ {
+  "trig": "\\v\\C\\\\(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega|parallel|perp|partial|nabla|hbar|ell|infty|oplus|ominus|otimes|oslash|square|star|dagger|vee|wedge|subseteq|subset|supseteq|supset|emptyset|exists|nexists|forall|implies|impliedby|iff|setminus|neg|lor|land|bigcup|bigcap|cdot|circ|times|simeq|approx) und",
+  "regex": true,
+  "body": "\\\\underline{\\\\${LS_CAPTURE_1}\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\\\(${GREEK}|${SYMBOL}) und"
+ },
+ {
+  "trig": "par",
+  "regex": false,
+  "body": "\\\\frac{ \\\\partial ${1:y} \\}{ \\\\partial ${2:x} \\} ${3}",
+  "mode": "math",
+  "auto": false,
+  "word": false,
+  "priority": 1000,
+  "desc": "par"
+ },
+ {
+  "trig": "\\v\\Cpa([A-Za-z])([A-Za-z])",
+  "regex": true,
+  "body": "\\\\frac{ \\\\partial ${LS_CAPTURE_1} \\}{ \\\\partial ${LS_CAPTURE_2} \\} ",
+  "mode": "math",
+  "auto": false,
+  "word": false,
+  "priority": 1000,
+  "desc": "pa([A-Za-z])([A-Za-z])"
+ },
+ {
+  "trig": "ddt",
+  "regex": false,
+  "body": "\\\\frac{d\\}{dt\\} ",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ddt"
+ },
+ {
+  "trig": "\\v\\C([^\\\\])int",
+  "regex": true,
+  "body": "${LS_CAPTURE_1}\\\\int",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 990,
+  "desc": "([^\\\\])int"
+ },
+ {
+  "trig": "\\int",
+  "regex": false,
+  "body": "\\\\int ${1} \\\\, d${2:x} ${3}",
+  "mode": "math",
+  "auto": false,
+  "word": false,
+  "priority": 1000,
+  "desc": "\\int"
+ },
+ {
+  "trig": "dint",
+  "regex": false,
+  "body": "\\\\int_{${1:0}\\}^{${2:1}\\} ${3} \\\\, d${4:x} ${5}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "dint"
+ },
+ {
+  "trig": "oint",
+  "regex": false,
+  "body": "\\\\oint",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "oint"
+ },
+ {
+  "trig": "iint",
+  "regex": false,
+  "body": "\\\\iint",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "iint"
+ },
+ {
+  "trig": "iiint",
+  "regex": false,
+  "body": "\\\\iiint",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "iiint"
+ },
+ {
+  "trig": "oinf",
+  "regex": false,
+  "body": "\\\\int_{0\\}^{\\\\infty\\} ${1} \\\\, d${2:x} ${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "oinf"
+ },
+ {
+  "trig": "infi",
+  "regex": false,
+  "body": "\\\\int_{-\\\\infty\\}^{\\\\infty\\} ${1} \\\\, d${2:x} ${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "infi"
+ },
+ {
+  "trig": "\\v\\C([^\\\\])(arcsin|sin|arccos|cos|arctan|tan|csc|sec|cot)",
+  "regex": true,
+  "body": "${LS_CAPTURE_1}\\\\${LS_CAPTURE_2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Add backslash before trig funcs"
+ },
+ {
+  "trig": "\\v\\C\\\\(arcsin|sin|arccos|cos|arctan|tan|csc|sec|cot)([A-Za-gi-z])",
+  "regex": true,
+  "body": "\\\\${LS_CAPTURE_1} ${LS_CAPTURE_2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Add space after trig funcs. Skips letter h to allow sinh, cosh, etc."
+ },
+ {
+  "trig": "\\v\\C\\\\(sinh|cosh|tanh|coth)([A-Za-z])",
+  "regex": true,
+  "body": "\\\\${LS_CAPTURE_1} ${LS_CAPTURE_2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Add space after hyperbolic trig funcs"
+ },
+ {
+  "trig": "kbt",
+  "regex": false,
+  "body": "k_{B\\}T",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "kbt"
+ },
+ {
+  "trig": "msun",
+  "regex": false,
+  "body": "M_{\\\\odot\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "msun"
+ },
+ {
+  "trig": "dag",
+  "regex": false,
+  "body": "^{\\\\dagger\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "dag"
+ },
+ {
+  "trig": "o+",
+  "regex": false,
+  "body": "\\\\oplus ",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "o+"
+ },
+ {
+  "trig": "ox",
+  "regex": false,
+  "body": "\\\\otimes ",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ox"
+ },
+ {
+  "trig": "bra",
+  "regex": false,
+  "body": "\\\\bra{${1}\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "bra"
+ },
+ {
+  "trig": "ket",
+  "regex": false,
+  "body": "\\\\ket{${1}\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ket"
+ },
+ {
+  "trig": "brk",
+  "regex": false,
+  "body": "\\\\braket{ ${1} | ${2} \\} ${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "brk"
+ },
+ {
+  "trig": "outer",
+  "regex": false,
+  "body": "\\\\ket{${1:\\\\psi}\\} \\\\bra{${1:\\\\psi}\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "outer"
+ },
+ {
+  "trig": "pmat",
+  "regex": false,
+  "body": "\\\\begin{pmatrix\\}\n${1}\n\\\\end{pmatrix\\}",
+  "mode": "display",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "pmat"
+ },
+ {
+  "trig": "bmat",
+  "regex": false,
+  "body": "\\\\begin{bmatrix\\}\n${1}\n\\\\end{bmatrix\\}",
+  "mode": "display",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "bmat"
+ },
+ {
+  "trig": "Bmat",
+  "regex": false,
+  "body": "\\\\begin{Bmatrix\\}\n${1}\n\\\\end{Bmatrix\\}",
+  "mode": "display",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Bmat"
+ },
+ {
+  "trig": "vmat",
+  "regex": false,
+  "body": "\\\\begin{vmatrix\\}\n${1}\n\\\\end{vmatrix\\}",
+  "mode": "display",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "vmat"
+ },
+ {
+  "trig": "Vmat",
+  "regex": false,
+  "body": "\\\\begin{Vmatrix\\}\n${1}\n\\\\end{Vmatrix\\}",
+  "mode": "display",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Vmat"
+ },
+ {
+  "trig": "matrix",
+  "regex": false,
+  "body": "\\\\begin{matrix\\}\n${1}\n\\\\end{matrix\\}",
+  "mode": "display",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "matrix"
+ },
+ {
+  "trig": "pmat",
+  "regex": false,
+  "body": "\\\\begin{pmatrix\\}${1}\\\\end{pmatrix\\}",
+  "mode": "inline",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "pmat"
+ },
+ {
+  "trig": "bmat",
+  "regex": false,
+  "body": "\\\\begin{bmatrix\\}${1}\\\\end{bmatrix\\}",
+  "mode": "inline",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "bmat"
+ },
+ {
+  "trig": "Bmat",
+  "regex": false,
+  "body": "\\\\begin{Bmatrix\\}${1}\\\\end{Bmatrix\\}",
+  "mode": "inline",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Bmat"
+ },
+ {
+  "trig": "vmat",
+  "regex": false,
+  "body": "\\\\begin{vmatrix\\}${1}\\\\end{vmatrix\\}",
+  "mode": "inline",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "vmat"
+ },
+ {
+  "trig": "Vmat",
+  "regex": false,
+  "body": "\\\\begin{Vmatrix\\}${1}\\\\end{Vmatrix\\}",
+  "mode": "inline",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Vmat"
+ },
+ {
+  "trig": "matrix",
+  "regex": false,
+  "body": "\\\\begin{matrix\\}${1}\\\\end{matrix\\}",
+  "mode": "inline",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "matrix"
+ },
+ {
+  "trig": "cases",
+  "regex": false,
+  "body": "\\\\begin{cases\\}\n${1}\n\\\\end{cases\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "cases"
+ },
+ {
+  "trig": "align",
+  "regex": false,
+  "body": "\\\\begin{aligned\\}\n${1}\n\\\\end{aligned\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "align"
+ },
+ {
+  "trig": "array",
+  "regex": false,
+  "body": "\\\\begin{array\\}\n${1}\n\\\\end{array\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "array"
+ },
+ {
+  "trig": "gather",
+  "regex": false,
+  "body": "\\\\begin{gather\\}\n${1}\n\\\\end{gather\\}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "gather"
+ },
+ {
+  "trig": "avg",
+  "regex": false,
+  "body": "\\\\langle ${1} \\\\rangle ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "avg"
+ },
+ {
+  "trig": "ip",
+  "regex": false,
+  "body": "\\\\langle ${1}, ${2} \\\\rangle ${3}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ip"
+ },
+ {
+  "trig": "norm",
+  "regex": false,
+  "body": "\\\\norm{${1}\\}${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1010,
+  "desc": "norm"
+ },
+ {
+  "trig": "Norm",
+  "regex": false,
+  "body": "\\\\lVert ${1} \\\\rVert ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1010,
+  "desc": "Norm"
+ },
+ {
+  "trig": "ceil",
+  "regex": false,
+  "body": "\\\\lceil ${1} \\\\rceil ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "ceil"
+ },
+ {
+  "trig": "floor",
+  "regex": false,
+  "body": "\\\\lfloor ${1} \\\\rfloor ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "floor"
+ },
+ {
+  "trig": "mod",
+  "regex": false,
+  "body": "|${1}|${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "mod"
+ },
+ {
+  "trig": "lr(",
+  "regex": false,
+  "body": "\\\\left( ${1} \\\\right) ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "lr("
+ },
+ {
+  "trig": "lr{",
+  "regex": false,
+  "body": "\\\\left\\\\{ ${1} \\\\right\\\\\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "lr{"
+ },
+ {
+  "trig": "max{",
+  "regex": false,
+  "body": "\\\\max\\\\!\\\\left\\\\{ ${1} \\\\right\\\\\\} ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "max{"
+ },
+ {
+  "trig": "lr[",
+  "regex": false,
+  "body": "\\\\left[ ${1} \\\\right] ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "lr["
+ },
+ {
+  "trig": "lr|",
+  "regex": false,
+  "body": "\\\\left| ${1} \\\\right| ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "lr|"
+ },
+ {
+  "trig": "lra",
+  "regex": false,
+  "body": "\\\\left< ${1} \\\\right> ${2}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "lra"
+ },
+ {
+  "trig": "\\v\\C([^'])%(<|>)([B-HJ-Zb-z])%(<|>)([\\n \\t.,?!:'])",
+  "regex": true,
+  "body": "${LS_CAPTURE_1}\\$${LS_CAPTURE_2}\\$${LS_CAPTURE_3}",
+  "mode": "text",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "([^'])\\b([B-HJ-Zb-z])\\b([\\n\\s.,?!:'])"
+ },
+ {
+  "trig": "\\v\\C(alpha|beta|gamma|Gamma|delta|Delta|epsilon|varepsilon|zeta|eta|theta|vartheta|Theta|iota|kappa|lambda|Lambda|mu|nu|xi|omicron|pi|rho|varrho|sigma|Sigma|tau|upsilon|Upsilon|phi|varphi|Phi|chi|psi|omega|Omega)([\\n \\t.,?!:'])",
+  "regex": true,
+  "body": "\\$\\\\${LS_CAPTURE_1}\\$${LS_CAPTURE_2}",
+  "mode": "text",
+  "auto": true,
+  "word": true,
+  "priority": 1000,
+  "desc": "(${GREEK})([\\n\\s.,?!:'])"
+ },
+ {
+  "trig": "\\v\\C([A-Za-z]\\=\\d+)([\\n \\t.,?!:'])",
+  "regex": true,
+  "body": "\\$${LS_CAPTURE_1}\\$${LS_CAPTURE_2}",
+  "mode": "text",
+  "auto": true,
+  "word": true,
+  "priority": 1000,
+  "desc": "([A-Za-z]=\\d+)([\\n\\s.,?!:'])"
+ },
+ {
+  "trig": "\\v\\C([A-Za-z]\\=[A-Za-z][+-]\\d+)([\\n \\t.,?!:'])",
+  "regex": true,
+  "body": "\\$${LS_CAPTURE_1}\\$${LS_CAPTURE_2}",
+  "mode": "text",
+  "auto": true,
+  "word": true,
+  "priority": 1000,
+  "desc": "([A-Za-z]=[A-Za-z][+-]\\d+)([\\n\\s.,?!:'])"
+ },
+ {
+  "trig": "tayl",
+  "regex": false,
+  "body": "${1:f}(${2:x} + ${3:h}) = ${1:f}(${2:x}) + ${1:f}'(${2:x})${3:h} + ${1:f}''(${2:x}) \\\\frac{${3:h}^{2\\}\\}{2!\\} + \\\\dots${4}",
+  "mode": "math",
+  "auto": true,
+  "word": false,
+  "priority": 1000,
+  "desc": "Taylor expansion"
+ }
+]

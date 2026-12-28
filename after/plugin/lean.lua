@@ -1,1 +1,3 @@
-require('lean').setup{ mappings = true }
+vim.g.lean_config = {
+    mappings = true,
+}

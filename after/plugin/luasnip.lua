@@ -42,17 +42,24 @@ require("luasnip.loaders.from_vscode").lazy_load()
 --         'function ${1}(${2}) \n{\n\t${3}\n}'),
 -- })
 --
--- -- Map "Ctrl + tab" (in insert mode)
--- to expand snippet and jump through fields to overwrite if cmp asks for autocomplete.
+-- Ctrl-k (kitty also sends it for Ctrl-Tab, see kitty.conf): with the completion
+-- menu open, accept the highlighted item or the top one; otherwise expand the
+-- snippet or jump to the next placeholder.
 vim.keymap.set(
     'i',
     '<C-k>',
     function()
-        if ls.expand_or_jumpable() then
+        local cmp = require('cmp')
+        if cmp.visible() then
+            if not cmp.get_selected_entry() then
+                cmp.select_next_item({ behavior = cmp.SelectBehavior.Select })
+            end
+            cmp.confirm({ select = true })
+        elseif ls.expand_or_jumpable() then
             ls.expand_or_jump()
         end
     end,
-    { desc = "LuaSnip: Jump to next placeholder or expand snippet" }
+    { desc = "Accept completion, else expand snippet / jump to next placeholder" }
 )
 
 -- Jump backwards in snippet placeholders

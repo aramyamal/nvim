@@ -66,7 +66,10 @@ require('pckr').add {
         "windwp/nvim-autopairs",
         event = "InsertEnter",
         config = function()
-            require("nvim-autopairs").setup {}
+            require("nvim-autopairs").setup {
+                -- default minus "%$": still pair brackets right before a closing $ in math
+                ignored_next_char = [=[[%w%%%'%[%"%.%`]]=],
+            }
         end
     },
     -- LSP Zero
@@ -180,13 +183,46 @@ require('pckr').add {
 
     "nvim-mini/mini.indentscope",
 
-    "obsidian-nvim/obsidian.nvim",
-
     "mlr-msft/vim-loves-dafny",
 
     {
         "zenbones-theme/zenbones.nvim",
         requires = "rktjmp/lush.nvim",
+    },
+
+    {
+        "nlebedevinc/moss-rose.nvim",
+        config = function()
+            require("moss-rose").setup({
+                variant = "auto",    -- follows 'background': dark or light
+                transparent = true,  -- no background, the terminal shows through
+            })
+        end,
+    },
+
+    {
+        "olimorris/onedarkpro.nvim",
+        config = function()
+            require("onedarkpro").setup({
+                options = { transparency = true }, -- no background, as with mellifluous
+                styles = { -- onedarkpro has no italics by default
+                    comments = "italic",
+                    keywords = "italic",
+                    conditionals = "italic",
+                },
+            })
+        end,
+    },
+
+    {
+        "ramojus/mellifluous.nvim",
+        config = function()
+            require("mellifluous").setup({
+                transparent_background = {
+                    enabled = true,
+                },
+            })
+        end,
     },
 
     -- {
@@ -248,4 +284,49 @@ require('pckr').add {
     },
     'Thiago4532/mdmath.nvim',
     "ajbucci/ipynb.nvim",
+    -- Using packer.nvim
+    {
+        'johnfrankmorgan/whitespace.nvim',
+        config = function()
+            require('whitespace-nvim').setup({
+                -- configuration options and their defaults
+
+                -- `highlight` configures which highlight is used to display
+                -- trailing whitespace
+                highlight = 'DiffDelete',
+
+                -- `ignored_filetypes` configures which filetypes to ignore when
+                -- displaying trailing whitespace
+                ignored_filetypes = { 'TelescopePrompt', 'Trouble', 'help', 'dashboard' },
+
+                -- `ignore_terminal` configures whether to ignore terminal buffers
+                ignore_terminal = true,
+
+                -- `return_cursor` configures if cursor should return to previous
+                -- position after trimming whitespace
+                return_cursor = true,
+            })
+
+            -- remove trailing whitespace with a keybinding
+            vim.keymap.set('n', '<Leader>tw', require('whitespace-nvim').trim)
+        end
+    },
+
+    "micangl/cmp-vimtex",
+    "hrsh7th/cmp-calc",
+ {
+    'folke/flash.nvim',
+    config = function()
+      require('flash').setup{
+        -- your flash.nvim options here, or leave empty for defaults
+      }
+
+      -- example keymaps (from flash.nvim's recommended setup)
+      vim.keymap.set({'n', 'x', 'o'}, 's', function() require('flash').jump() end, { desc = 'Flash' })
+      vim.keymap.set({'n', 'x', 'o'}, 'S', function() require('flash').treesitter() end, { desc = 'Flash Treesitter' })
+      vim.keymap.set('o', 'r', function() require('flash').remote() end, { desc = 'Remote Flash' })
+      vim.keymap.set({'o', 'x'}, 'R', function() require('flash').treesitter_search() end, { desc = 'Treesitter Search' })
+      vim.keymap.set('c', '<c-s>', function() require('flash').toggle() end, { desc = 'Toggle Flash Search' })
+    end
+  },
 }

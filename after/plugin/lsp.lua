@@ -5,7 +5,7 @@ vim.api.nvim_create_augroup("AutoFormat", {})
 vim.api.nvim_create_autocmd(
     "BufWritePost",
     {
-        pattern = { "*.rs", "*.lua", "*.go", "*.ts", "*.cpp", "*.h, *.ts, *.js, *.html, *.css" },
+        pattern = { "*.rs", "*.lua", "*.go", "*.ts", "*.cpp", "*.h", "*.ts", "*.js", "*.html", "*.css" },
         group = "AutoFormat",
         callback = function()
             vim.lsp.buf.format()
@@ -34,7 +34,7 @@ end)
 --- read this: https://github.com/VonHeikemen/lsp-zero.nvim/blob/v3.x/doc/md/guides/integrate-with-mason-nvim.md
 require('mason').setup({})
 require('mason-lspconfig').setup({
-    ensure_installed = { "gopls", "clangd", "pylsp", "lua_ls", "rust_analyzer", "html" },
+    ensure_installed = { "gopls", "pylsp", "lua_ls", "rust_analyzer", "html" }, -- clangd removed
     automatic_enable = {
         exclude = {
             "ltex_plus",
@@ -42,6 +42,7 @@ require('mason-lspconfig').setup({
         }
     }
 })
+
 
 local function dummy_commands(names)
     local t = {}
@@ -123,18 +124,47 @@ local cmp = require('cmp')
 local ls = require('luasnip')
 local cmp_action = require('lsp-zero').cmp_action()
 
+-- Accept the highlighted completion, or the top one if none is highlighted
+-- (Ctrl-y; Ctrl-k/Ctrl-Tab does the same in luasnip.lua).
+local function accept_top(fallback)
+    if cmp.visible() then
+        if not cmp.get_selected_entry() then
+            cmp.select_next_item({ behavior = cmp.SelectBehavior.Select })
+        end
+        cmp.confirm({ select = true })
+    else
+        fallback()
+    end
+end
+
 cmp.setup({
     mapping = {
-        -- Tab: if completion menu is visible, confirm selection; else, behave like supertab
+        -- Tab: never accepts completions. Expands/jumps to the next snippet
+        -- placeholder, else steps over a closing bracket/quote, else inserts a tab.
         ['<Tab>'] = cmp.mapping(function(fallback)
-            if cmp.visible() then
-                cmp.confirm({ select = true })
-            elseif ls.expand_or_jumpable() then
+            if ls.expand_or_jumpable() then
                 ls.expand_or_jump()
             else
-                fallback()
+                local col = vim.api.nvim_win_get_cursor(0)[2]
+                local next_char = vim.api.nvim_get_current_line():sub(col + 1, col + 1)
+                if next_char:match("[%)%]}>\"'`$|]") then
+                    vim.api.nvim_win_set_cursor(0, { vim.fn.line("."), col + 1 })
+                else
+                    fallback()
+                end
             end
         end, { 'i', 's' }),
+
+        -- Completion menu: Ctrl-y (or Ctrl-Tab) accepts, Ctrl-n/Ctrl-p select, Ctrl-e closes,
+        -- Ctrl-Space opens it manually.
+        -- Ctrl-y: if nothing is highlighted, highlight the top item first (the same
+        -- as Ctrl-n), then accept. Never falls through to Vim's built-in Ctrl-y
+        -- (copy the character above) while the menu is open.
+        ['<C-y>'] = cmp.mapping(accept_top, { 'i', 's' }),
+        ['<C-n>'] = cmp.mapping.select_next_item(),
+        ['<C-p>'] = cmp.mapping.select_prev_item(),
+        ['<C-e>'] = cmp.mapping.abort(),
+        ['<C-Space>'] = cmp.mapping.complete(),
 
         -- Shift-Tab: jump backward in snippet
         ['<S-Tab>'] = cmp.mapping(function(fallback)
@@ -153,6 +183,8 @@ cmp.setup({
     sources = {
         { name = 'nvim_lsp' },
         { name = 'luasnip' },
+        { name = "vimtex" },
+        { name = "calc" },
         -- more sources
     },
     experimental = {
@@ -171,3 +203,8 @@ vim.lsp.config.lua_ls = {
     }
 }
 vim.lsp.enable('lua_ls')
+
+vim.lsp.config.clangd = {
+    cmd = { "clangd" }, -- assumes clangd is on your PATH; use full path e.g. "/usr/bin/clangd" if not
+}
+vim.lsp.enable('clangd')
