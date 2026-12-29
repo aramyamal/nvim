@@ -1,9 +1,48 @@
 -- Colorschemes. Moss Rose is the active one (set in lua/aramjamal/init.lua, which follows
--- the system light/dark theme); the others stay installed and load when selected.
+-- the system light/dark theme); on a computer with desktop-look it is Material instead
+-- (lua/aramjamal/desktop_look.lua). The others stay installed and load when selected.
 return {
     {
+        "marko-cerovac/material.nvim",
+        lazy = not vim.g.desktop_look,
+        priority = 1000,
+        config = function()
+            require("material").setup({
+                styles = {
+                    comments = { italic = true },
+                    keywords = { italic = true },
+                },
+                plugins = {
+                    "dap",
+                    "gitsigns",
+                    "mini",
+                    "nvim-cmp",
+                    "nvim-web-devicons",
+                    "telescope",
+                    "which-key",
+                },
+                -- cursor: Windows XP taskbar blue in the light XP style; in the dark
+                -- Zephyr style ("darker") cursor and accent are a muted sage that
+                -- matches kitty, tmux and the wallpaper
+                custom_colors = function(colors)
+                    if vim.g.material_style == "darker" then
+                        colors.editor.cursor = "#8fae9c"
+                        colors.editor.accent = "#8fae9c"
+                    else
+                        colors.editor.cursor = "#0053d2"
+                    end
+                end,
+                -- the ~ after the end of a file in the comment colour (as before)
+                custom_highlights = {
+                    EndOfBuffer = { link = "Comment" },
+                },
+            })
+        end,
+    },
+
+    {
         "nlebedevinc/moss-rose.nvim",
-        lazy = false,
+        lazy = vim.g.desktop_look,
         priority = 1000,
         config = function()
             -- Changes are made in Moss Rose's palette, not group by group, so every

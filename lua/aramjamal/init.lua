@@ -1,15 +1,24 @@
+-- On a computer set up with desktop-look (~/.config/desktop-looks/current exists), Neovim
+-- follows the desktop look: see lua/aramjamal/desktop_look.lua. Everywhere else it uses
+-- Moss Rose, following the system light/dark theme.
+vim.g.desktop_look = vim.uv.fs_stat(vim.fn.expand("~/.config/desktop-looks/current")) ~= nil
+
 require("aramjamal.remap")
 require("aramjamal.set")
 require("aramjamal.lazy")
 
--- Automatically adjust theme of nvim according to system theme
-local system_theme = vim.fn.system('get_theme_mode'):gsub('\n', '')
-if system_theme == "dark" then
-    vim.o.background = "dark"
-    vim.cmd("colorscheme moss-rose")
+if vim.g.desktop_look then
+    require("aramjamal.desktop_look")
 else
-    vim.o.background = "light"
-    vim.cmd("colorscheme moss-rose")
+    -- Automatically adjust theme of nvim according to system theme
+    local system_theme = vim.fn.system('get_theme_mode'):gsub('\n', '')
+    if system_theme == "dark" then
+        vim.o.background = "dark"
+        vim.cmd("colorscheme moss-rose")
+    else
+        vim.o.background = "light"
+        vim.cmd("colorscheme moss-rose")
+    end
 end
 
 -- -- Automatically adjust theme of nvim according to KDE system theme

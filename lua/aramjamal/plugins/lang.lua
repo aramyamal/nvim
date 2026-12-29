@@ -179,7 +179,12 @@ return {
         build = "deno task --quiet build:fast",
         config = function()
             local peek = require("peek")
-            local system_theme = vim.fn.system('get_theme_mode'):gsub('\n', '')
+            local system_theme
+            if vim.g.desktop_look then
+                system_theme = vim.o.background -- follows the desktop look
+            else
+                system_theme = vim.fn.system('get_theme_mode'):gsub('\n', '')
+            end
             if system_theme ~= "dark" then
                 system_theme = "light"
             end

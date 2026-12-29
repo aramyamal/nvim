@@ -13,7 +13,7 @@ require("lazy").setup({
     -- Load plugins at startup, as pckr did, unless a spec says otherwise
     -- (event, ft, cmd or keys). Colorschemes other than the active one load on demand.
     defaults = { lazy = false },
-    install = { colorscheme = { "moss-rose" } },
+    install = { colorscheme = { vim.g.desktop_look and "material" or "moss-rose" } },
     checker = { enabled = false },          -- no automatic update checks
     change_detection = { notify = false },
     rocks = { enabled = false },            -- no plugin needs luarocks
