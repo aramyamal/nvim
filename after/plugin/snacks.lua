@@ -1,3 +1,0 @@
-require("snacks").setup({
-    terminal = {},
-})

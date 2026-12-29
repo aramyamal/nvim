@@ -1,6 +1,6 @@
 require("aramjamal.remap")
 require("aramjamal.set")
-require("aramjamal.pckr")
+require("aramjamal.lazy")
 
 -- Automatically adjust theme of nvim according to system theme
 local system_theme = vim.fn.system('get_theme_mode'):gsub('\n', '')
